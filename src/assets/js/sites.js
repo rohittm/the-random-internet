@@ -279,7 +279,13 @@ let sites = [
        URL: "https://lvluplife.com/",
        description: "Get some real life challenging problems by building your own profile and deal with your problems from simple to high level. ",
        logo: ""
-     }
+     },
+	 {
+       name: "cringe.am",
+       URL: "https://cringe.am/",
+       description: "Find out which household item you are, get your most awkward story rated for cringe from 0 to 100, and read made-up news about everyday embarrassment.",
+       logo: ""
+     } 
 
 ];
 
